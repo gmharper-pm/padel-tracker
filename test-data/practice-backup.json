@@ -1,0 +1,5364 @@
+{
+  "version": 1,
+  "savedAt": "2026-12-02T18:00:00.000Z",
+  "settings": {
+    "levelGap": 0.25,
+    "minReliability": 70,
+    "minMatches": 20,
+    "lastBackupAt": "2026-10-20T20:00:00.000Z"
+  },
+  "clubs": [
+    {
+      "id": "c_1",
+      "name": "Practice Indoor Gavà",
+      "indoor": true
+    },
+    {
+      "id": "c_2",
+      "name": "Practice Indoor Sants",
+      "indoor": true
+    },
+    {
+      "id": "c_3",
+      "name": "Practice Indoor Hospitalet",
+      "indoor": true
+    },
+    {
+      "id": "c_4",
+      "name": "Practice Outdoor Beach",
+      "indoor": false
+    },
+    {
+      "id": "c_5",
+      "name": "Practice Outdoor Park",
+      "indoor": false
+    }
+  ],
+  "players": [
+    {
+      "id": "p_1",
+      "name": "Matej"
+    },
+    {
+      "id": "p_2",
+      "name": "Matej 2"
+    },
+    {
+      "id": "p_3",
+      "name": "Jordi"
+    },
+    {
+      "id": "p_4",
+      "name": "Marc"
+    },
+    {
+      "id": "p_5",
+      "name": "Pau"
+    },
+    {
+      "id": "p_6",
+      "name": "Albert"
+    },
+    {
+      "id": "p_7",
+      "name": "Sergi"
+    },
+    {
+      "id": "p_8",
+      "name": "Oriol"
+    },
+    {
+      "id": "p_9",
+      "name": "Javi"
+    },
+    {
+      "id": "p_10",
+      "name": "David"
+    },
+    {
+      "id": "p_11",
+      "name": "Alex"
+    },
+    {
+      "id": "p_12",
+      "name": "Nacho"
+    },
+    {
+      "id": "p_13",
+      "name": "Toni"
+    },
+    {
+      "id": "p_14",
+      "name": "Dani"
+    },
+    {
+      "id": "p_15",
+      "name": "Edu"
+    },
+    {
+      "id": "p_16",
+      "name": "Lucas"
+    },
+    {
+      "id": "p_17",
+      "name": "Hugo"
+    },
+    {
+      "id": "p_18",
+      "name": "Iker"
+    },
+    {
+      "id": "p_19",
+      "name": "Raul"
+    },
+    {
+      "id": "p_20",
+      "name": "Biel"
+    }
+  ],
+  "matches": [
+    {
+      "id": "m_prac_001",
+      "date": "2025-12-03",
+      "savedAt": "2025-12-03T19:30:00.000Z",
+      "clubId": "c_2",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "me": {
+        "level": 4.88,
+        "reliability": 78
+      },
+      "partner": {
+        "playerId": "p_4",
+        "level": 4.26,
+        "reliability": 83
+      },
+      "opp1": {
+        "playerId": "p_7",
+        "level": 4.62,
+        "reliability": 84
+      },
+      "opp2": {
+        "playerId": "p_15",
+        "level": 4.21,
+        "reliability": 78
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_002",
+      "date": "2025-12-05",
+      "savedAt": "2025-12-05T19:30:00.000Z",
+      "clubId": "c_4",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "me": {
+        "level": 4.89,
+        "reliability": 78
+      },
+      "partner": {
+        "playerId": "p_8",
+        "level": 5.49,
+        "reliability": 89
+      },
+      "opp1": {
+        "playerId": "p_3",
+        "level": 4.74,
+        "reliability": 97
+      },
+      "opp2": {
+        "playerId": "p_19",
+        "level": 4.65,
+        "reliability": 74
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_003",
+      "date": "2025-12-06",
+      "savedAt": "2025-12-06T19:30:00.000Z",
+      "clubId": "c_2",
+      "side": "right",
+      "sets": [
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "me": {
+        "level": 4.91,
+        "reliability": 78
+      },
+      "partner": {
+        "playerId": "p_3",
+        "level": 4.91,
+        "reliability": 71
+      },
+      "opp1": {
+        "playerId": null,
+        "level": 5.32,
+        "reliability": 94
+      },
+      "opp2": {
+        "playerId": "p_2",
+        "level": 5.31,
+        "reliability": 82
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_004",
+      "date": "2025-12-12",
+      "savedAt": "2025-12-12T19:30:00.000Z",
+      "clubId": "c_5",
+      "side": null,
+      "sets": [
+        [
+          6,
+          0
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "me": {
+        "level": 4.9,
+        "reliability": 78
+      },
+      "partner": {
+        "playerId": "p_1",
+        "level": 5.27,
+        "reliability": 76
+      },
+      "opp1": {
+        "playerId": "p_8",
+        "level": 4.71,
+        "reliability": 91
+      },
+      "opp2": {
+        "playerId": "p_4",
+        "level": 4.6,
+        "reliability": 74
+      },
+      "levelAfter": 4.92,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_005",
+      "date": "2025-12-14",
+      "savedAt": "2025-12-14T19:30:00.000Z",
+      "clubId": "c_1",
+      "side": "right",
+      "sets": [
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "me": {
+        "level": 4.92,
+        "reliability": 79
+      },
+      "partner": {
+        "playerId": "p_18",
+        "level": 4.8,
+        "reliability": 96
+      },
+      "opp1": {
+        "playerId": "p_4",
+        "level": 4.59,
+        "reliability": 91
+      },
+      "opp2": {
+        "playerId": null,
+        "level": 4.45,
+        "reliability": 75
+      },
+      "levelAfter": 4.95,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_006",
+      "date": "2025-12-26",
+      "savedAt": "2025-12-26T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": "right",
+      "sets": [
+        [
+          3,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "me": {
+        "level": 4.95,
+        "reliability": 79
+      },
+      "partner": {
+        "playerId": "p_4",
+        "level": 4.52,
+        "reliability": 71
+      },
+      "opp1": {
+        "playerId": "p_19",
+        "level": 5.13,
+        "reliability": 92
+      },
+      "opp2": {
+        "playerId": "p_15",
+        "level": 5.04,
+        "reliability": 74
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_007",
+      "date": "2026-01-01",
+      "savedAt": "2026-01-01T19:30:00.000Z",
+      "clubId": "c_1",
+      "side": "left",
+      "sets": [
+        [
+          2,
+          6
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "me": {
+        "level": 4.93,
+        "reliability": 79
+      },
+      "partner": {
+        "playerId": "p_12",
+        "level": 4.81,
+        "reliability": 83
+      },
+      "opp1": {
+        "playerId": "p_18",
+        "level": 5.09,
+        "reliability": 89
+      },
+      "opp2": {
+        "playerId": "p_15",
+        "level": 4.84,
+        "reliability": 72
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_008",
+      "date": "2026-01-04",
+      "savedAt": "2026-01-04T19:30:00.000Z",
+      "clubId": "c_2",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          2
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "me": {
+        "level": 4.97,
+        "reliability": 79
+      },
+      "partner": {
+        "playerId": "p_7",
+        "level": 4.35,
+        "reliability": 74
+      },
+      "opp1": {
+        "playerId": "p_15",
+        "level": 5.26,
+        "reliability": 61
+      },
+      "opp2": {
+        "playerId": "p_13",
+        "level": 5.22,
+        "reliability": 90
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_009",
+      "date": "2026-01-05",
+      "savedAt": "2026-01-05T19:30:00.000Z",
+      "clubId": "c_1",
+      "side": "right",
+      "sets": [
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.01,
+        "reliability": 79
+      },
+      "partner": {
+        "playerId": "p_12",
+        "level": 4.47,
+        "reliability": 81
+      },
+      "opp1": {
+        "playerId": "p_1",
+        "level": 5.07,
+        "reliability": 73
+      },
+      "opp2": {
+        "playerId": "p_2",
+        "level": 4.64,
+        "reliability": 97
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_010",
+      "date": "2026-01-18",
+      "savedAt": "2026-01-18T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "me": {
+        "level": 4.98,
+        "reliability": 79
+      },
+      "partner": {
+        "playerId": null,
+        "level": 5.14,
+        "reliability": 72
+      },
+      "opp1": {
+        "playerId": "p_15",
+        "level": 5.28,
+        "reliability": 80
+      },
+      "opp2": {
+        "playerId": "p_8",
+        "level": 4.89,
+        "reliability": 79
+      },
+      "levelAfter": 5.01,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_011",
+      "date": "2026-01-23",
+      "savedAt": "2026-01-23T19:30:00.000Z",
+      "clubId": "c_5",
+      "side": "right",
+      "sets": [
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.01,
+        "reliability": 80
+      },
+      "partner": {
+        "playerId": "p_13",
+        "level": 4.29,
+        "reliability": 89
+      },
+      "opp1": {
+        "playerId": "p_5",
+        "level": 4.61,
+        "reliability": 41
+      },
+      "opp2": {
+        "playerId": "p_8",
+        "level": 4.58,
+        "reliability": 85
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_012",
+      "date": "2026-01-26",
+      "savedAt": "2026-01-26T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": null,
+      "sets": [
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "me": {
+        "level": 5.04,
+        "reliability": 80
+      },
+      "partner": {
+        "playerId": "p_12",
+        "level": 5.08,
+        "reliability": 70
+      },
+      "opp1": {
+        "playerId": "p_2",
+        "level": 5.53,
+        "reliability": 87
+      },
+      "opp2": {
+        "playerId": "p_8",
+        "level": 5.22,
+        "reliability": 89
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_013",
+      "date": "2026-01-27",
+      "savedAt": "2026-01-27T19:30:00.000Z",
+      "clubId": "c_2",
+      "side": "right",
+      "sets": [
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.09,
+        "reliability": 80
+      },
+      "partner": {
+        "playerId": "p_14",
+        "level": 4.69,
+        "reliability": 76
+      },
+      "opp1": {
+        "playerId": null,
+        "level": 5.14,
+        "reliability": 71
+      },
+      "opp2": {
+        "playerId": "p_6",
+        "level": 4.94,
+        "reliability": 82
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_014",
+      "date": "2026-01-30",
+      "savedAt": "2026-01-30T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          7
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "me": {
+        "level": 5.06,
+        "reliability": 80
+      },
+      "partner": {
+        "playerId": "p_4",
+        "level": 5.06,
+        "reliability": 91
+      },
+      "opp1": {
+        "playerId": "p_8",
+        "level": 5.68,
+        "reliability": 77
+      },
+      "opp2": {
+        "playerId": "p_12",
+        "level": 5.27,
+        "reliability": 93
+      },
+      "levelAfter": 5.04,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_015",
+      "date": "2026-01-31",
+      "savedAt": "2026-01-31T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": "left",
+      "sets": [
+        [
+          0,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "me": {
+        "level": null,
+        "reliability": 80
+      },
+      "partner": {
+        "playerId": null,
+        "level": 4.38,
+        "reliability": 82
+      },
+      "opp1": {
+        "playerId": "p_8",
+        "level": 5.39,
+        "reliability": 79
+      },
+      "opp2": {
+        "playerId": "p_16",
+        "level": 4.95,
+        "reliability": 94
+      },
+      "levelAfter": 5.02,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_016",
+      "date": "2026-02-01",
+      "savedAt": "2026-02-01T19:30:00.000Z",
+      "clubId": "c_1",
+      "side": "right",
+      "sets": [
+        [
+          3,
+          6
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.02,
+        "reliability": 80
+      },
+      "partner": {
+        "playerId": null,
+        "level": 4.61,
+        "reliability": 75
+      },
+      "opp1": {
+        "playerId": "p_2",
+        "level": 4.95,
+        "reliability": 78
+      },
+      "opp2": {
+        "playerId": "p_7",
+        "level": 4.82,
+        "reliability": 92
+      },
+      "levelAfter": 4.99,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_017",
+      "date": "2026-02-02",
+      "savedAt": "2026-02-02T19:30:00.000Z",
+      "clubId": "c_4",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "me": {
+        "level": 4.99,
+        "reliability": 80
+      },
+      "partner": {
+        "playerId": "p_3",
+        "level": 5.7,
+        "reliability": 98
+      },
+      "opp1": {
+        "playerId": "p_18",
+        "level": 5.5,
+        "reliability": 76
+      },
+      "opp2": {
+        "playerId": "p_13",
+        "level": 5.01,
+        "reliability": 92
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "Late finish, tired legs",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_018",
+      "date": "2026-02-05",
+      "savedAt": "2026-02-05T19:30:00.000Z",
+      "clubId": "c_1",
+      "side": "right",
+      "sets": [
+        [
+          3,
+          6
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.02,
+        "reliability": 81
+      },
+      "partner": {
+        "playerId": null,
+        "level": 5.12,
+        "reliability": 60
+      },
+      "opp1": {
+        "playerId": "p_8",
+        "level": 5.1,
+        "reliability": 79
+      },
+      "opp2": {
+        "playerId": "p_3",
+        "level": 4.97,
+        "reliability": 74
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_019",
+      "date": "2026-02-06",
+      "savedAt": "2026-02-06T19:30:00.000Z",
+      "clubId": "c_2",
+      "side": "left",
+      "sets": [
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "me": {
+        "level": 5,
+        "reliability": 81
+      },
+      "partner": {
+        "playerId": "p_4",
+        "level": 4.27,
+        "reliability": 68
+      },
+      "opp1": {
+        "playerId": "p_3",
+        "level": 4.58,
+        "reliability": 74
+      },
+      "opp2": {
+        "playerId": "p_17",
+        "level": 4.55,
+        "reliability": 80
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_020",
+      "date": "2026-02-11",
+      "savedAt": "2026-02-11T19:30:00.000Z",
+      "clubId": "c_2",
+      "side": null,
+      "sets": [
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "me": {
+        "level": 5.03,
+        "reliability": 81
+      },
+      "partner": {
+        "playerId": "p_10",
+        "level": 4.36,
+        "reliability": 78
+      },
+      "opp1": {
+        "playerId": "p_4",
+        "level": 4.44,
+        "reliability": 94
+      },
+      "opp2": {
+        "playerId": "p_9",
+        "level": 4,
+        "reliability": 58
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_021",
+      "date": "2026-02-12",
+      "savedAt": "2026-02-12T19:30:00.000Z",
+      "clubId": "c_1",
+      "side": "right",
+      "sets": [
+        [
+          1,
+          6
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.04,
+        "reliability": 81
+      },
+      "partner": {
+        "playerId": "p_7",
+        "level": 5.22,
+        "reliability": 91
+      },
+      "opp1": {
+        "playerId": null,
+        "level": 5.46,
+        "reliability": 83
+      },
+      "opp2": {
+        "playerId": "p_16",
+        "level": 5.09,
+        "reliability": 85
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_022",
+      "date": "2026-02-13",
+      "savedAt": "2026-02-13T19:30:00.000Z",
+      "clubId": "c_4",
+      "side": "right",
+      "sets": [
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.02,
+        "reliability": 81
+      },
+      "partner": {
+        "playerId": "p_17",
+        "level": 4.59,
+        "reliability": 86
+      },
+      "opp1": {
+        "playerId": "p_16",
+        "level": 5.25,
+        "reliability": 95
+      },
+      "opp2": {
+        "playerId": "p_20",
+        "level": 5.04,
+        "reliability": 75
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_023",
+      "date": "2026-02-16",
+      "savedAt": "2026-02-16T19:30:00.000Z",
+      "clubId": "c_5",
+      "side": "left",
+      "sets": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5,
+        "reliability": 81
+      },
+      "partner": {
+        "playerId": "p_16",
+        "level": 4.28,
+        "reliability": 37
+      },
+      "opp1": {
+        "playerId": "p_19",
+        "level": 5.05,
+        "reliability": 97
+      },
+      "opp2": {
+        "playerId": "p_20",
+        "level": null,
+        "reliability": 48
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "Late finish, tired legs",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_024",
+      "date": "2026-02-18",
+      "savedAt": "2026-02-18T19:30:00.000Z",
+      "clubId": "c_4",
+      "side": "left",
+      "sets": [
+        [
+          6,
+          7
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "me": {
+        "level": 4.99,
+        "reliability": 81
+      },
+      "partner": {
+        "playerId": "p_2",
+        "level": 4.29,
+        "reliability": 82
+      },
+      "opp1": {
+        "playerId": "p_8",
+        "level": 5.03,
+        "reliability": 92
+      },
+      "opp2": {
+        "playerId": "p_3",
+        "level": 4.58,
+        "reliability": 77
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_025",
+      "date": "2026-02-20",
+      "savedAt": "2026-02-20T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": "right",
+      "sets": [
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "me": {
+        "level": 4.98,
+        "reliability": 82
+      },
+      "partner": {
+        "playerId": "p_2",
+        "level": 4.32,
+        "reliability": 92
+      },
+      "opp1": {
+        "playerId": "p_9",
+        "level": 4.76,
+        "reliability": 72
+      },
+      "opp2": {
+        "playerId": "p_11",
+        "level": 4.59,
+        "reliability": 88
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_026",
+      "date": "2026-02-22",
+      "savedAt": "2026-02-22T19:30:00.000Z",
+      "clubId": "c_1",
+      "side": "left",
+      "sets": [
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "me": {
+        "level": 4.94,
+        "reliability": 82
+      },
+      "partner": {
+        "playerId": "p_3",
+        "level": 4.23,
+        "reliability": 93
+      },
+      "opp1": {
+        "playerId": "p_4",
+        "level": 4.72,
+        "reliability": 75
+      },
+      "opp2": {
+        "playerId": "p_14",
+        "level": 4.4,
+        "reliability": 94
+      },
+      "levelAfter": 4.91,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_027",
+      "date": "2026-03-01",
+      "savedAt": "2026-03-01T19:30:00.000Z",
+      "clubId": "c_5",
+      "side": "left",
+      "sets": [
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "me": {
+        "level": 4.91,
+        "reliability": 82
+      },
+      "partner": {
+        "playerId": "p_6",
+        "level": 4.36,
+        "reliability": 91
+      },
+      "opp1": {
+        "playerId": "p_14",
+        "level": 5.06,
+        "reliability": 87
+      },
+      "opp2": {
+        "playerId": "p_3",
+        "level": 4.58,
+        "reliability": 81
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "Late finish, tired legs",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_028",
+      "date": "2026-03-03",
+      "savedAt": "2026-03-03T19:30:00.000Z",
+      "clubId": "c_4",
+      "side": null,
+      "sets": [
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "me": {
+        "level": 4.9,
+        "reliability": 82
+      },
+      "partner": {
+        "playerId": "p_20",
+        "level": 4.93,
+        "reliability": 79
+      },
+      "opp1": {
+        "playerId": "p_3",
+        "level": 5.08,
+        "reliability": 77
+      },
+      "opp2": {
+        "playerId": "p_19",
+        "level": 4.85,
+        "reliability": 76
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_029",
+      "date": "2026-03-04",
+      "savedAt": "2026-03-04T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": "right",
+      "sets": [
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "me": {
+        "level": 4.93,
+        "reliability": 82
+      },
+      "partner": {
+        "playerId": "p_15",
+        "level": 4.74,
+        "reliability": 90
+      },
+      "opp1": {
+        "playerId": "p_17",
+        "level": 5.19,
+        "reliability": 76
+      },
+      "opp2": {
+        "playerId": null,
+        "level": 5.12,
+        "reliability": 74
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_030",
+      "date": "2026-03-08",
+      "savedAt": "2026-03-08T19:30:00.000Z",
+      "clubId": "c_4",
+      "side": "left",
+      "sets": [
+        [
+          5,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "me": {
+        "level": 4.92,
+        "reliability": 82
+      },
+      "partner": {
+        "playerId": "p_5",
+        "level": 4.86,
+        "reliability": 88
+      },
+      "opp1": {
+        "playerId": "p_4",
+        "level": 4.76,
+        "reliability": 76
+      },
+      "opp2": {
+        "playerId": "p_20",
+        "level": 4.63,
+        "reliability": 32
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_031",
+      "date": "2026-03-09",
+      "savedAt": "2026-03-09T19:30:00.000Z",
+      "clubId": "c_2",
+      "side": "right",
+      "sets": [
+        [
+          0,
+          6
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "me": {
+        "level": 4.89,
+        "reliability": 83
+      },
+      "partner": {
+        "playerId": "p_20",
+        "level": 4.51,
+        "reliability": 80
+      },
+      "opp1": {
+        "playerId": "p_17",
+        "level": 4.79,
+        "reliability": 95
+      },
+      "opp2": {
+        "playerId": "p_3",
+        "level": 4.4,
+        "reliability": 78
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_032",
+      "date": "2026-03-13",
+      "savedAt": "2026-03-13T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": "left",
+      "sets": [
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "me": {
+        "level": 4.85,
+        "reliability": 83
+      },
+      "partner": {
+        "playerId": "p_10",
+        "level": 5.04,
+        "reliability": 95
+      },
+      "opp1": {
+        "playerId": "p_12",
+        "level": 5.4,
+        "reliability": 83
+      },
+      "opp2": {
+        "playerId": "p_20",
+        "level": 5.28,
+        "reliability": 84
+      },
+      "levelAfter": 4.84,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_033",
+      "date": "2026-03-14",
+      "savedAt": "2026-03-14T19:30:00.000Z",
+      "clubId": "c_1",
+      "side": "left",
+      "sets": [
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "me": {
+        "level": 4.84,
+        "reliability": 83
+      },
+      "partner": {
+        "playerId": "p_10",
+        "level": 4.86,
+        "reliability": 56
+      },
+      "opp1": {
+        "playerId": null,
+        "level": 4.46,
+        "reliability": 94
+      },
+      "opp2": {
+        "playerId": "p_4",
+        "level": 4.41,
+        "reliability": 90
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "Opponents very strong at the net",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_034",
+      "date": "2026-03-17",
+      "savedAt": "2026-03-17T19:30:00.000Z",
+      "clubId": "c_2",
+      "side": "right",
+      "sets": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "me": {
+        "level": 4.87,
+        "reliability": 83
+      },
+      "partner": {
+        "playerId": "p_15",
+        "level": 5.02,
+        "reliability": 91
+      },
+      "opp1": {
+        "playerId": "p_13",
+        "level": 5.01,
+        "reliability": 94
+      },
+      "opp2": {
+        "playerId": "p_18",
+        "level": 4.79,
+        "reliability": 78
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_035",
+      "date": "2026-03-21",
+      "savedAt": "2026-03-21T19:30:00.000Z",
+      "clubId": "c_5",
+      "side": "right",
+      "sets": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "me": {
+        "level": 4.84,
+        "reliability": 83
+      },
+      "partner": {
+        "playerId": "p_16",
+        "level": 4.44,
+        "reliability": 93
+      },
+      "opp1": {
+        "playerId": "p_9",
+        "level": 4.3,
+        "reliability": 86
+      },
+      "opp2": {
+        "playerId": "p_17",
+        "level": 4.04,
+        "reliability": 96
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_036",
+      "date": "2026-03-24",
+      "savedAt": "2026-03-24T19:30:00.000Z",
+      "clubId": "c_4",
+      "side": null,
+      "sets": [
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "me": {
+        "level": 4.79,
+        "reliability": 83
+      },
+      "partner": {
+        "playerId": null,
+        "level": 5.48,
+        "reliability": 78
+      },
+      "opp1": {
+        "playerId": "p_4",
+        "level": 5.7,
+        "reliability": 93
+      },
+      "opp2": {
+        "playerId": "p_13",
+        "level": 5.47,
+        "reliability": 93
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_037",
+      "date": "2026-03-29",
+      "savedAt": "2026-03-29T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "me": {
+        "level": 4.79,
+        "reliability": 83
+      },
+      "partner": {
+        "playerId": "p_9",
+        "level": 4.95,
+        "reliability": 89
+      },
+      "opp1": {
+        "playerId": "p_5",
+        "level": 4.45,
+        "reliability": 94
+      },
+      "opp2": {
+        "playerId": "p_1",
+        "level": 4.24,
+        "reliability": 97
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_038",
+      "date": "2026-03-31",
+      "savedAt": "2026-03-31T19:30:00.000Z",
+      "clubId": "c_1",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "me": {
+        "level": 4.82,
+        "reliability": 84
+      },
+      "partner": {
+        "playerId": "p_5",
+        "level": 4.49,
+        "reliability": 92
+      },
+      "opp1": {
+        "playerId": "p_20",
+        "level": 4.09,
+        "reliability": 81
+      },
+      "opp2": {
+        "playerId": "p_19",
+        "level": 4.04,
+        "reliability": 97
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_039",
+      "date": "2026-04-05",
+      "savedAt": "2026-04-05T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": "right",
+      "sets": [
+        [
+          0,
+          6
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "me": {
+        "level": 4.83,
+        "reliability": 84
+      },
+      "partner": {
+        "playerId": "p_6",
+        "level": 5.41,
+        "reliability": 85
+      },
+      "opp1": {
+        "playerId": "p_3",
+        "level": 5.54,
+        "reliability": 61
+      },
+      "opp2": {
+        "playerId": "p_20",
+        "level": 5.08,
+        "reliability": 92
+      },
+      "levelAfter": 4.82,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_040",
+      "date": "2026-04-08",
+      "savedAt": "2026-04-08T19:30:00.000Z",
+      "clubId": "c_2",
+      "side": "left",
+      "sets": [
+        [
+          4,
+          6
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "me": {
+        "level": 4.82,
+        "reliability": 84
+      },
+      "partner": {
+        "playerId": "p_12",
+        "level": 4.38,
+        "reliability": 38
+      },
+      "opp1": {
+        "playerId": "p_11",
+        "level": 4.84,
+        "reliability": 78
+      },
+      "opp2": {
+        "playerId": "p_17",
+        "level": 4.74,
+        "reliability": 40
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_041",
+      "date": "2026-04-09",
+      "savedAt": "2026-04-09T19:30:00.000Z",
+      "clubId": "c_4",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "me": {
+        "level": 4.81,
+        "reliability": 84
+      },
+      "partner": {
+        "playerId": "p_3",
+        "level": 4.46,
+        "reliability": 85
+      },
+      "opp1": {
+        "playerId": "p_4",
+        "level": 5.25,
+        "reliability": 72
+      },
+      "opp2": {
+        "playerId": null,
+        "level": 4.76,
+        "reliability": 75
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_042",
+      "date": "2026-04-10",
+      "savedAt": "2026-04-10T19:30:00.000Z",
+      "clubId": "c_4",
+      "side": "right",
+      "sets": [
+        [
+          1,
+          6
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "me": {
+        "level": 4.78,
+        "reliability": 84
+      },
+      "partner": {
+        "playerId": "p_6",
+        "level": 4.89,
+        "reliability": 84
+      },
+      "opp1": {
+        "playerId": "p_13",
+        "level": 4.94,
+        "reliability": 75
+      },
+      "opp2": {
+        "playerId": "p_1",
+        "level": 4.56,
+        "reliability": 74
+      },
+      "levelAfter": 4.77,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_043",
+      "date": "2026-04-12",
+      "savedAt": "2026-04-12T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "me": {
+        "level": 4.77,
+        "reliability": 84
+      },
+      "partner": {
+        "playerId": "p_19",
+        "level": 4.83,
+        "reliability": 75
+      },
+      "opp1": {
+        "playerId": "p_9",
+        "level": 4.3,
+        "reliability": 50
+      },
+      "opp2": {
+        "playerId": "p_15",
+        "level": 4.23,
+        "reliability": 81
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_044",
+      "date": "2026-04-14",
+      "savedAt": "2026-04-14T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": null,
+      "sets": [
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "me": {
+        "level": 4.81,
+        "reliability": 84
+      },
+      "partner": {
+        "playerId": "p_10",
+        "level": 4.08,
+        "reliability": 86
+      },
+      "opp1": {
+        "playerId": "p_14",
+        "level": 4.22,
+        "reliability": 89
+      },
+      "opp2": {
+        "playerId": "p_20",
+        "level": 3.77,
+        "reliability": 81
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_045",
+      "date": "2026-04-18",
+      "savedAt": "2026-04-18T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": "right",
+      "sets": [
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "me": {
+        "level": 4.83,
+        "reliability": 85
+      },
+      "partner": {
+        "playerId": "p_3",
+        "level": 4.37,
+        "reliability": 73
+      },
+      "opp1": {
+        "playerId": "p_16",
+        "level": 4.96,
+        "reliability": 77
+      },
+      "opp2": {
+        "playerId": "p_20",
+        "level": 4.46,
+        "reliability": 78
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_046",
+      "date": "2026-04-23",
+      "savedAt": "2026-04-23T19:30:00.000Z",
+      "clubId": "c_5",
+      "side": "right",
+      "sets": [
+        [
+          0,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "me": {
+        "level": 4.86,
+        "reliability": 85
+      },
+      "partner": {
+        "playerId": "p_8",
+        "level": 5.53,
+        "reliability": 77
+      },
+      "opp1": {
+        "playerId": "p_1",
+        "level": 5.72,
+        "reliability": 70
+      },
+      "opp2": {
+        "playerId": "p_6",
+        "level": 5.31,
+        "reliability": 89
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_047",
+      "date": "2026-04-24",
+      "savedAt": "2026-04-24T19:30:00.000Z",
+      "clubId": "c_2",
+      "side": "right",
+      "sets": [
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "me": {
+        "level": 4.85,
+        "reliability": 85
+      },
+      "partner": {
+        "playerId": "p_14",
+        "level": 4.85,
+        "reliability": 92
+      },
+      "opp1": {
+        "playerId": "p_18",
+        "level": 5.06,
+        "reliability": 83
+      },
+      "opp2": {
+        "playerId": "p_11",
+        "level": 4.86,
+        "reliability": 90
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_048",
+      "date": "2026-04-26",
+      "savedAt": "2026-04-26T19:30:00.000Z",
+      "clubId": "c_2",
+      "side": "left",
+      "sets": [
+        [
+          1,
+          6
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "me": {
+        "level": 4.84,
+        "reliability": 85
+      },
+      "partner": {
+        "playerId": "p_6",
+        "level": 5,
+        "reliability": 76
+      },
+      "opp1": {
+        "playerId": "p_12",
+        "level": 4.69,
+        "reliability": 95
+      },
+      "opp2": {
+        "playerId": "p_1",
+        "level": 4.43,
+        "reliability": 86
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_049",
+      "date": "2026-04-27",
+      "savedAt": "2026-04-27T19:30:00.000Z",
+      "clubId": "c_1",
+      "side": "left",
+      "sets": [
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "me": {
+        "level": 4.81,
+        "reliability": 85
+      },
+      "partner": {
+        "playerId": "p_20",
+        "level": 4.85,
+        "reliability": 91
+      },
+      "opp1": {
+        "playerId": "p_18",
+        "level": 4.27,
+        "reliability": 77
+      },
+      "opp2": {
+        "playerId": "p_4",
+        "level": null,
+        "reliability": 74
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_050",
+      "date": "2026-04-29",
+      "savedAt": "2026-04-29T19:30:00.000Z",
+      "clubId": "c_4",
+      "side": "right",
+      "sets": [
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "me": {
+        "level": 4.83,
+        "reliability": 85
+      },
+      "partner": {
+        "playerId": "p_20",
+        "level": 4.81,
+        "reliability": 74
+      },
+      "opp1": {
+        "playerId": "p_3",
+        "level": 5.04,
+        "reliability": 96
+      },
+      "opp2": {
+        "playerId": null,
+        "level": 4.84,
+        "reliability": 76
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_051",
+      "date": "2026-05-01",
+      "savedAt": "2026-05-01T19:30:00.000Z",
+      "clubId": "c_1",
+      "side": "right",
+      "sets": [
+        [
+          7,
+          6
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "me": {
+        "level": 4.87,
+        "reliability": 86
+      },
+      "partner": {
+        "playerId": "p_19",
+        "level": 4.99,
+        "reliability": 77
+      },
+      "opp1": {
+        "playerId": null,
+        "level": 4.51,
+        "reliability": 95
+      },
+      "opp2": {
+        "playerId": "p_20",
+        "level": 4.46,
+        "reliability": 71
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_052",
+      "date": "2026-05-02",
+      "savedAt": "2026-05-02T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": null,
+      "sets": [
+        [
+          1,
+          6
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "me": {
+        "level": 4.9,
+        "reliability": 86
+      },
+      "partner": {
+        "playerId": "p_2",
+        "level": 4.78,
+        "reliability": 90
+      },
+      "opp1": {
+        "playerId": "p_8",
+        "level": 5.46,
+        "reliability": 78
+      },
+      "opp2": {
+        "playerId": "p_1",
+        "level": 5,
+        "reliability": 92
+      },
+      "levelAfter": 4.89,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_053",
+      "date": "2026-05-03",
+      "savedAt": "2026-05-03T19:30:00.000Z",
+      "clubId": "c_2",
+      "side": "right",
+      "sets": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "me": {
+        "level": 4.89,
+        "reliability": 86
+      },
+      "partner": {
+        "playerId": "p_13",
+        "level": 4.94,
+        "reliability": 91
+      },
+      "opp1": {
+        "playerId": "p_14",
+        "level": 4.89,
+        "reliability": 77
+      },
+      "opp2": {
+        "playerId": "p_7",
+        "level": 4.66,
+        "reliability": 90
+      },
+      "levelAfter": 4.86,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_054",
+      "date": "2026-05-04",
+      "savedAt": "2026-05-04T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "me": {
+        "level": 4.86,
+        "reliability": 86
+      },
+      "partner": {
+        "playerId": null,
+        "level": 4.74,
+        "reliability": 91
+      },
+      "opp1": {
+        "playerId": "p_11",
+        "level": 5.01,
+        "reliability": 76
+      },
+      "opp2": {
+        "playerId": "p_10",
+        "level": 4.74,
+        "reliability": 87
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_055",
+      "date": "2026-05-07",
+      "savedAt": "2026-05-07T19:30:00.000Z",
+      "clubId": "c_5",
+      "side": "right",
+      "sets": [
+        [
+          0,
+          6
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "me": {
+        "level": 4.9,
+        "reliability": 86
+      },
+      "partner": {
+        "playerId": "p_16",
+        "level": 5.53,
+        "reliability": 84
+      },
+      "opp1": {
+        "playerId": "p_17",
+        "level": 5.37,
+        "reliability": 81
+      },
+      "opp2": {
+        "playerId": "p_1",
+        "level": 5.33,
+        "reliability": 81
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_056",
+      "date": "2026-05-08",
+      "savedAt": "2026-05-08T19:30:00.000Z",
+      "clubId": "c_2",
+      "side": "left",
+      "sets": [
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "me": {
+        "level": 4.89,
+        "reliability": 86
+      },
+      "partner": {
+        "playerId": "p_15",
+        "level": 4.54,
+        "reliability": 73
+      },
+      "opp1": {
+        "playerId": "p_16",
+        "level": 4.36,
+        "reliability": 86
+      },
+      "opp2": {
+        "playerId": "p_6",
+        "level": 4.12,
+        "reliability": 90
+      },
+      "levelAfter": 4.92,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_057",
+      "date": "2026-05-09",
+      "savedAt": "2026-05-09T19:30:00.000Z",
+      "clubId": "c_1",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "me": {
+        "level": 4.92,
+        "reliability": 86
+      },
+      "partner": {
+        "playerId": "p_4",
+        "level": 4.26,
+        "reliability": 80
+      },
+      "opp1": {
+        "playerId": "p_6",
+        "level": 4.88,
+        "reliability": 97
+      },
+      "opp2": {
+        "playerId": "p_2",
+        "level": 4.55,
+        "reliability": 80
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_058",
+      "date": "2026-05-11",
+      "savedAt": "2026-05-11T19:30:00.000Z",
+      "clubId": "c_2",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "me": {
+        "level": 4.96,
+        "reliability": 87
+      },
+      "partner": {
+        "playerId": "p_12",
+        "level": 5.03,
+        "reliability": 76
+      },
+      "opp1": {
+        "playerId": "p_7",
+        "level": 4.53,
+        "reliability": 59
+      },
+      "opp2": {
+        "playerId": null,
+        "level": 4.45,
+        "reliability": 75
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_059",
+      "date": "2026-05-13",
+      "savedAt": "2026-05-13T19:30:00.000Z",
+      "clubId": "c_1",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "me": {
+        "level": 4.99,
+        "reliability": 87
+      },
+      "partner": {
+        "playerId": "p_15",
+        "level": 5.17,
+        "reliability": 87
+      },
+      "opp1": {
+        "playerId": "p_2",
+        "level": 4.73,
+        "reliability": 74
+      },
+      "opp2": {
+        "playerId": "p_13",
+        "level": 4.73,
+        "reliability": 86
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_060",
+      "date": "2026-05-21",
+      "savedAt": "2026-05-21T19:30:00.000Z",
+      "clubId": "c_5",
+      "side": null,
+      "sets": [
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "me": {
+        "level": 5.02,
+        "reliability": 87
+      },
+      "partner": {
+        "playerId": "p_3",
+        "level": 4.96,
+        "reliability": 70
+      },
+      "opp1": {
+        "playerId": "p_8",
+        "level": 5.05,
+        "reliability": 76
+      },
+      "opp2": {
+        "playerId": "p_19",
+        "level": 4.72,
+        "reliability": 93
+      },
+      "levelAfter": 5.05,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_061",
+      "date": "2026-05-30",
+      "savedAt": "2026-05-30T19:30:00.000Z",
+      "clubId": "c_4",
+      "side": "right",
+      "sets": [
+        [
+          1,
+          6
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "me": {
+        "level": 5.05,
+        "reliability": 87
+      },
+      "partner": {
+        "playerId": "p_4",
+        "level": 5.74,
+        "reliability": 80
+      },
+      "opp1": {
+        "playerId": "p_5",
+        "level": 5.37,
+        "reliability": 97
+      },
+      "opp2": {
+        "playerId": "p_10",
+        "level": 5.12,
+        "reliability": 76
+      },
+      "levelAfter": 5.02,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_062",
+      "date": "2026-05-31",
+      "savedAt": "2026-05-31T19:30:00.000Z",
+      "clubId": "c_5",
+      "side": "left",
+      "sets": [
+        [
+          3,
+          6
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.02,
+        "reliability": 87
+      },
+      "partner": {
+        "playerId": "p_14",
+        "level": 5.35,
+        "reliability": 92
+      },
+      "opp1": {
+        "playerId": "p_18",
+        "level": 5.89,
+        "reliability": 77
+      },
+      "opp2": {
+        "playerId": "p_10",
+        "level": 5.65,
+        "reliability": 89
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_063",
+      "date": "2026-06-01",
+      "savedAt": "2026-06-01T19:30:00.000Z",
+      "clubId": "c_4",
+      "side": "right",
+      "sets": [
+        [
+          3,
+          6
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5,
+        "reliability": 87
+      },
+      "partner": {
+        "playerId": "p_3",
+        "level": 5.09,
+        "reliability": 85
+      },
+      "opp1": {
+        "playerId": "p_19",
+        "level": 5.7,
+        "reliability": 82
+      },
+      "opp2": {
+        "playerId": "p_12",
+        "level": 5.26,
+        "reliability": 84
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "Late finish, tired legs",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_064",
+      "date": "2026-06-10",
+      "savedAt": "2026-06-10T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": "right",
+      "sets": [
+        [
+          3,
+          6
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "me": {
+        "level": 4.98,
+        "reliability": 87
+      },
+      "partner": {
+        "playerId": "p_15",
+        "level": 5.36,
+        "reliability": 75
+      },
+      "opp1": {
+        "playerId": "p_16",
+        "level": 5.19,
+        "reliability": 83
+      },
+      "opp2": {
+        "playerId": "p_19",
+        "level": 4.86,
+        "reliability": 72
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "Late finish, tired legs",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_065",
+      "date": "2026-06-11",
+      "savedAt": "2026-06-11T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": "right",
+      "sets": [
+        [
+          7,
+          5
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "me": {
+        "level": 4.96,
+        "reliability": 88
+      },
+      "partner": {
+        "playerId": "p_17",
+        "level": 5.03,
+        "reliability": 73
+      },
+      "opp1": {
+        "playerId": "p_1",
+        "level": 4.76,
+        "reliability": 75
+      },
+      "opp2": {
+        "playerId": "p_4",
+        "level": 4.45,
+        "reliability": 88
+      },
+      "levelAfter": 4.99,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_066",
+      "date": "2026-06-12",
+      "savedAt": "2026-06-12T19:30:00.000Z",
+      "clubId": "c_4",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          2
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "me": {
+        "level": 4.99,
+        "reliability": 88
+      },
+      "partner": {
+        "playerId": null,
+        "level": 4.57,
+        "reliability": 81
+      },
+      "opp1": {
+        "playerId": null,
+        "level": 5.38,
+        "reliability": 93
+      },
+      "opp2": {
+        "playerId": "p_3",
+        "level": 5.27,
+        "reliability": 93
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "Windy, lots of lobs",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_067",
+      "date": "2026-06-18",
+      "savedAt": "2026-06-18T19:30:00.000Z",
+      "clubId": "c_2",
+      "side": "right",
+      "sets": [
+        [
+          3,
+          6
+        ],
+        [
+          7,
+          5
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "me": {
+        "level": null,
+        "reliability": 88
+      },
+      "partner": {
+        "playerId": "p_3",
+        "level": 5.56,
+        "reliability": 96
+      },
+      "opp1": {
+        "playerId": "p_15",
+        "level": 5.54,
+        "reliability": 82
+      },
+      "opp2": {
+        "playerId": "p_16",
+        "level": 5.26,
+        "reliability": 84
+      },
+      "levelAfter": 4.96,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_068",
+      "date": "2026-06-25",
+      "savedAt": "2026-06-25T19:30:00.000Z",
+      "clubId": "c_4",
+      "side": "left",
+      "sets": [
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "me": {
+        "level": 4.96,
+        "reliability": 88
+      },
+      "partner": {
+        "playerId": "p_16",
+        "level": 4.3,
+        "reliability": 91
+      },
+      "opp1": {
+        "playerId": null,
+        "level": 4.58,
+        "reliability": 74
+      },
+      "opp2": {
+        "playerId": "p_1",
+        "level": 4.3,
+        "reliability": 92
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_069",
+      "date": "2026-06-26",
+      "savedAt": "2026-06-26T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": "right",
+      "sets": [
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5,
+        "reliability": 88
+      },
+      "partner": {
+        "playerId": "p_1",
+        "level": 5.61,
+        "reliability": 95
+      },
+      "opp1": {
+        "playerId": "p_2",
+        "level": 6.01,
+        "reliability": 94
+      },
+      "opp2": {
+        "playerId": "p_20",
+        "level": 5.73,
+        "reliability": 81
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_070",
+      "date": "2026-06-29",
+      "savedAt": "2026-06-29T19:30:00.000Z",
+      "clubId": "c_2",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "me": {
+        "level": 4.98,
+        "reliability": 88
+      },
+      "partner": {
+        "playerId": "p_14",
+        "level": 5.62,
+        "reliability": 80
+      },
+      "opp1": {
+        "playerId": "p_8",
+        "level": 5.48,
+        "reliability": 96
+      },
+      "opp2": {
+        "playerId": "p_16",
+        "level": 5.4,
+        "reliability": 92
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_071",
+      "date": "2026-06-30",
+      "savedAt": "2026-06-30T19:30:00.000Z",
+      "clubId": "c_5",
+      "side": "right",
+      "sets": [
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.02,
+        "reliability": 89
+      },
+      "partner": {
+        "playerId": "p_8",
+        "level": 4.98,
+        "reliability": 94
+      },
+      "opp1": {
+        "playerId": "p_4",
+        "level": 5.64,
+        "reliability": 88
+      },
+      "opp2": {
+        "playerId": "p_5",
+        "level": 5.4,
+        "reliability": 72
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_072",
+      "date": "2026-07-02",
+      "savedAt": "2026-07-02T19:30:00.000Z",
+      "clubId": "c_5",
+      "side": "right",
+      "sets": [
+        [
+          7,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "me": {
+        "level": 5.01,
+        "reliability": 89
+      },
+      "partner": {
+        "playerId": "p_2",
+        "level": 4.93,
+        "reliability": 73
+      },
+      "opp1": {
+        "playerId": "p_6",
+        "level": 5.11,
+        "reliability": 81
+      },
+      "opp2": {
+        "playerId": null,
+        "level": 5.07,
+        "reliability": 56
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_073",
+      "date": "2026-07-04",
+      "savedAt": "2026-07-04T19:30:00.000Z",
+      "clubId": "c_2",
+      "side": "left",
+      "sets": [
+        [
+          6,
+          4
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5,
+        "reliability": 89
+      },
+      "partner": {
+        "playerId": "p_8",
+        "level": 5.2,
+        "reliability": 77
+      },
+      "opp1": {
+        "playerId": "p_5",
+        "level": 4.56,
+        "reliability": 77
+      },
+      "opp2": {
+        "playerId": "p_1",
+        "level": 4.51,
+        "reliability": 95
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_074",
+      "date": "2026-07-04",
+      "savedAt": "2026-07-04T21:30:00.000Z",
+      "clubId": "c_1",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "me": {
+        "level": 5.03,
+        "reliability": 89
+      },
+      "partner": {
+        "playerId": "p_4",
+        "level": 4.5,
+        "reliability": 90
+      },
+      "opp1": {
+        "playerId": null,
+        "level": 4.72,
+        "reliability": 76
+      },
+      "opp2": {
+        "playerId": "p_17",
+        "level": 4.66,
+        "reliability": 91
+      },
+      "levelAfter": 5.05,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_075",
+      "date": "2026-07-05",
+      "savedAt": "2026-07-05T19:30:00.000Z",
+      "clubId": "c_2",
+      "side": "right",
+      "sets": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.05,
+        "reliability": 89
+      },
+      "partner": {
+        "playerId": null,
+        "level": 4.39,
+        "reliability": 77
+      },
+      "opp1": {
+        "playerId": "p_20",
+        "level": 5.37,
+        "reliability": 86
+      },
+      "opp2": {
+        "playerId": "p_16",
+        "level": 4.88,
+        "reliability": 84
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_076",
+      "date": "2026-07-07",
+      "savedAt": "2026-07-07T19:30:00.000Z",
+      "clubId": "c_5",
+      "side": "left",
+      "sets": [
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "me": {
+        "level": 5.03,
+        "reliability": 89
+      },
+      "partner": {
+        "playerId": null,
+        "level": 5.18,
+        "reliability": 75
+      },
+      "opp1": {
+        "playerId": null,
+        "level": 4.79,
+        "reliability": 82
+      },
+      "opp2": {
+        "playerId": "p_2",
+        "level": 4.55,
+        "reliability": 72
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_077",
+      "date": "2026-07-09",
+      "savedAt": "2026-07-09T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "me": {
+        "level": 5.06,
+        "reliability": 89
+      },
+      "partner": {
+        "playerId": null,
+        "level": 5.82,
+        "reliability": 70
+      },
+      "opp1": {
+        "playerId": "p_6",
+        "level": 5.57,
+        "reliability": 79
+      },
+      "opp2": {
+        "playerId": "p_13",
+        "level": 5.54,
+        "reliability": 75
+      },
+      "levelAfter": 5.1,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "Late finish, tired legs",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_078",
+      "date": "2026-07-10",
+      "savedAt": "2026-07-10T19:30:00.000Z",
+      "clubId": "c_4",
+      "side": "left",
+      "sets": [
+        [
+          0,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "me": {
+        "level": 5.1,
+        "reliability": 90
+      },
+      "partner": {
+        "playerId": "p_11",
+        "level": 4.71,
+        "reliability": 78
+      },
+      "opp1": {
+        "playerId": "p_7",
+        "level": 4.94,
+        "reliability": 84
+      },
+      "opp2": {
+        "playerId": "p_20",
+        "level": 4.59,
+        "reliability": 97
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_079",
+      "date": "2026-07-15",
+      "savedAt": "2026-07-15T19:30:00.000Z",
+      "clubId": "c_4",
+      "side": "left",
+      "sets": [
+        [
+          1,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.07,
+        "reliability": 90
+      },
+      "partner": {
+        "playerId": "p_8",
+        "level": 5.26,
+        "reliability": 31
+      },
+      "opp1": {
+        "playerId": "p_12",
+        "level": 5.66,
+        "reliability": 71
+      },
+      "opp2": {
+        "playerId": "p_6",
+        "level": 5.44,
+        "reliability": 93
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_080",
+      "date": "2026-07-16",
+      "savedAt": "2026-07-16T19:30:00.000Z",
+      "clubId": "c_1",
+      "side": "right",
+      "sets": [
+        [
+          2,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "me": {
+        "level": 5.05,
+        "reliability": 90
+      },
+      "partner": {
+        "playerId": "p_15",
+        "level": 4.94,
+        "reliability": 80
+      },
+      "opp1": {
+        "playerId": null,
+        "level": 5.25,
+        "reliability": 81
+      },
+      "opp2": {
+        "playerId": "p_3",
+        "level": 4.75,
+        "reliability": 88
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_081",
+      "date": "2026-07-23",
+      "savedAt": "2026-07-23T19:30:00.000Z",
+      "clubId": "c_2",
+      "side": "left",
+      "sets": [
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.03,
+        "reliability": 90
+      },
+      "partner": {
+        "playerId": "p_11",
+        "level": 4.36,
+        "reliability": 91
+      },
+      "opp1": {
+        "playerId": "p_6",
+        "level": 5.21,
+        "reliability": 89
+      },
+      "opp2": {
+        "playerId": "p_19",
+        "level": null,
+        "reliability": 80
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_082",
+      "date": "2026-07-24",
+      "savedAt": "2026-07-24T19:30:00.000Z",
+      "clubId": "c_4",
+      "side": "right",
+      "sets": [
+        [
+          7,
+          6
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "me": {
+        "level": 5.02,
+        "reliability": 90
+      },
+      "partner": {
+        "playerId": "p_1",
+        "level": 4.53,
+        "reliability": 70
+      },
+      "opp1": {
+        "playerId": "p_11",
+        "level": 4.26,
+        "reliability": 72
+      },
+      "opp2": {
+        "playerId": "p_14",
+        "level": 4.23,
+        "reliability": 95
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_083",
+      "date": "2026-07-26",
+      "savedAt": "2026-07-26T19:30:00.000Z",
+      "clubId": "c_1",
+      "side": "right",
+      "sets": [
+        [
+          1,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "me": {
+        "level": 5.04,
+        "reliability": 90
+      },
+      "partner": {
+        "playerId": "p_17",
+        "level": 4.46,
+        "reliability": 89
+      },
+      "opp1": {
+        "playerId": "p_18",
+        "level": 5.19,
+        "reliability": 80
+      },
+      "opp2": {
+        "playerId": "p_8",
+        "level": 4.7,
+        "reliability": 89
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_084",
+      "date": "2026-08-02",
+      "savedAt": "2026-08-02T19:30:00.000Z",
+      "clubId": "c_5",
+      "side": "right",
+      "sets": [
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.02,
+        "reliability": 90
+      },
+      "partner": {
+        "playerId": "p_11",
+        "level": 4.47,
+        "reliability": 78
+      },
+      "opp1": {
+        "playerId": "p_20",
+        "level": 4.38,
+        "reliability": 89
+      },
+      "opp2": {
+        "playerId": "p_3",
+        "level": 4.32,
+        "reliability": 86
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_085",
+      "date": "2026-08-12",
+      "savedAt": "2026-08-12T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "me": {
+        "level": 4.99,
+        "reliability": 91
+      },
+      "partner": {
+        "playerId": "p_17",
+        "level": 5.17,
+        "reliability": 84
+      },
+      "opp1": {
+        "playerId": "p_15",
+        "level": 5.3,
+        "reliability": 80
+      },
+      "opp2": {
+        "playerId": null,
+        "level": 5.19,
+        "reliability": 90
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_086",
+      "date": "2026-08-13",
+      "savedAt": "2026-08-13T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.02,
+        "reliability": 91
+      },
+      "partner": {
+        "playerId": "p_3",
+        "level": 4.9,
+        "reliability": 92
+      },
+      "opp1": {
+        "playerId": "p_11",
+        "level": 5.2,
+        "reliability": 40
+      },
+      "opp2": {
+        "playerId": "p_12",
+        "level": 5.05,
+        "reliability": 75
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_087",
+      "date": "2026-08-18",
+      "savedAt": "2026-08-18T19:30:00.000Z",
+      "clubId": "c_2",
+      "side": "left",
+      "sets": [
+        [
+          6,
+          2
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "me": {
+        "level": 5,
+        "reliability": 91
+      },
+      "partner": {
+        "playerId": "p_12",
+        "level": 4.38,
+        "reliability": 84
+      },
+      "opp1": {
+        "playerId": null,
+        "level": 4.74,
+        "reliability": 98
+      },
+      "opp2": {
+        "playerId": "p_18",
+        "level": 4.62,
+        "reliability": 74
+      },
+      "levelAfter": 5.04,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_088",
+      "date": "2026-08-19",
+      "savedAt": "2026-08-19T19:30:00.000Z",
+      "clubId": "c_4",
+      "side": "left",
+      "sets": [
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.04,
+        "reliability": 91
+      },
+      "partner": {
+        "playerId": "p_20",
+        "level": 4.38,
+        "reliability": 83
+      },
+      "opp1": {
+        "playerId": "p_19",
+        "level": 5.48,
+        "reliability": 72
+      },
+      "opp2": {
+        "playerId": "p_4",
+        "level": 5,
+        "reliability": 92
+      },
+      "levelAfter": 5.03,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_089",
+      "date": "2026-08-21",
+      "savedAt": "2026-08-21T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": "right",
+      "sets": [
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "me": {
+        "level": 5.03,
+        "reliability": 91
+      },
+      "partner": {
+        "playerId": "p_8",
+        "level": 4.87,
+        "reliability": 85
+      },
+      "opp1": {
+        "playerId": "p_13",
+        "level": 5.65,
+        "reliability": 89
+      },
+      "opp2": {
+        "playerId": "p_6",
+        "level": 5.27,
+        "reliability": 74
+      },
+      "levelAfter": 5.02,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_090",
+      "date": "2026-08-23",
+      "savedAt": "2026-08-23T19:30:00.000Z",
+      "clubId": "c_1",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "me": {
+        "level": 5.02,
+        "reliability": 91
+      },
+      "partner": {
+        "playerId": "p_12",
+        "level": 4.98,
+        "reliability": 97
+      },
+      "opp1": {
+        "playerId": null,
+        "level": 4.6,
+        "reliability": 90
+      },
+      "opp2": {
+        "playerId": "p_18",
+        "level": 4.34,
+        "reliability": 92
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_091",
+      "date": "2026-08-26",
+      "savedAt": "2026-08-26T19:30:00.000Z",
+      "clubId": "c_5",
+      "side": "right",
+      "sets": [
+        [
+          5,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.05,
+        "reliability": 92
+      },
+      "partner": {
+        "playerId": "p_3",
+        "level": 4.83,
+        "reliability": null
+      },
+      "opp1": {
+        "playerId": "p_1",
+        "level": 5.62,
+        "reliability": 90
+      },
+      "opp2": {
+        "playerId": "p_2",
+        "level": 5.3,
+        "reliability": 93
+      },
+      "levelAfter": 5.04,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_092",
+      "date": "2026-09-01",
+      "savedAt": "2026-09-01T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": "left",
+      "sets": [
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.04,
+        "reliability": 92
+      },
+      "partner": {
+        "playerId": "p_1",
+        "level": 4.51,
+        "reliability": 96
+      },
+      "opp1": {
+        "playerId": "p_4",
+        "level": 4.98,
+        "reliability": 88
+      },
+      "opp2": {
+        "playerId": "p_2",
+        "level": 4.54,
+        "reliability": 76
+      },
+      "levelAfter": 5.02,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_093",
+      "date": "2026-09-03",
+      "savedAt": "2026-09-03T19:30:00.000Z",
+      "clubId": "c_1",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "me": {
+        "level": 5.02,
+        "reliability": 92
+      },
+      "partner": {
+        "playerId": null,
+        "level": 5.12,
+        "reliability": 80
+      },
+      "opp1": {
+        "playerId": "p_3",
+        "level": 5.25,
+        "reliability": 74
+      },
+      "opp2": {
+        "playerId": null,
+        "level": 4.82,
+        "reliability": 72
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_094",
+      "date": "2026-09-05",
+      "savedAt": "2026-09-05T19:30:00.000Z",
+      "clubId": "c_1",
+      "side": "right",
+      "sets": [
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.06,
+        "reliability": 92
+      },
+      "partner": {
+        "playerId": "p_9",
+        "level": 4.62,
+        "reliability": 77
+      },
+      "opp1": {
+        "playerId": "p_6",
+        "level": 5.45,
+        "reliability": 48
+      },
+      "opp2": {
+        "playerId": null,
+        "level": 4.97,
+        "reliability": 71
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_095",
+      "date": "2026-09-07",
+      "savedAt": "2026-09-07T19:30:00.000Z",
+      "clubId": "c_5",
+      "side": "left",
+      "sets": [
+        [
+          6,
+          0
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.04,
+        "reliability": 92
+      },
+      "partner": {
+        "playerId": "p_13",
+        "level": 4.35,
+        "reliability": 98
+      },
+      "opp1": {
+        "playerId": "p_3",
+        "level": 5.41,
+        "reliability": 77
+      },
+      "opp2": {
+        "playerId": null,
+        "level": 5.01,
+        "reliability": 75
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_096",
+      "date": "2026-09-12",
+      "savedAt": "2026-09-12T19:30:00.000Z",
+      "clubId": "c_1",
+      "side": "right",
+      "sets": [
+        [
+          4,
+          6
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.09,
+        "reliability": 92
+      },
+      "partner": {
+        "playerId": null,
+        "level": 4.73,
+        "reliability": 90
+      },
+      "opp1": {
+        "playerId": "p_14",
+        "level": 5.34,
+        "reliability": 94
+      },
+      "opp2": {
+        "playerId": null,
+        "level": 5.16,
+        "reliability": 84
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_097",
+      "date": "2026-09-15",
+      "savedAt": "2026-09-15T19:30:00.000Z",
+      "clubId": "c_5",
+      "side": "left",
+      "sets": [
+        [
+          2,
+          6
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.06,
+        "reliability": 92
+      },
+      "partner": {
+        "playerId": "p_11",
+        "level": 4.99,
+        "reliability": 77
+      },
+      "opp1": {
+        "playerId": null,
+        "level": 5.51,
+        "reliability": 87
+      },
+      "opp2": {
+        "playerId": "p_2",
+        "level": 5.45,
+        "reliability": 72
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_098",
+      "date": "2026-09-21",
+      "savedAt": "2026-09-21T19:30:00.000Z",
+      "clubId": "c_4",
+      "side": "left",
+      "sets": [
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.05,
+        "reliability": 93
+      },
+      "partner": {
+        "playerId": "p_16",
+        "level": 4.4,
+        "reliability": 86
+      },
+      "opp1": {
+        "playerId": null,
+        "level": 4.42,
+        "reliability": 96
+      },
+      "opp2": {
+        "playerId": "p_15",
+        "level": 4.32,
+        "reliability": 93
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_099",
+      "date": "2026-09-22",
+      "savedAt": "2026-09-22T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          4
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.03,
+        "reliability": 93
+      },
+      "partner": {
+        "playerId": "p_18",
+        "level": 4.92,
+        "reliability": 89
+      },
+      "opp1": {
+        "playerId": "p_13",
+        "level": 5.02,
+        "reliability": 84
+      },
+      "opp2": {
+        "playerId": null,
+        "level": 4.77,
+        "reliability": 70
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_100",
+      "date": "2026-09-24",
+      "savedAt": "2026-09-24T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "me": {
+        "level": 5.01,
+        "reliability": 93
+      },
+      "partner": {
+        "playerId": "p_4",
+        "level": 4.33,
+        "reliability": 87
+      },
+      "opp1": {
+        "playerId": "p_1",
+        "level": 4.42,
+        "reliability": 70
+      },
+      "opp2": {
+        "playerId": "p_2",
+        "level": 4.02,
+        "reliability": 78
+      },
+      "levelAfter": null,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_101",
+      "date": "2026-09-27",
+      "savedAt": "2026-09-27T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "me": {
+        "level": 5.02,
+        "reliability": 93
+      },
+      "partner": {
+        "playerId": "p_7",
+        "level": 4.4,
+        "reliability": 98
+      },
+      "opp1": {
+        "playerId": "p_14",
+        "level": 5.37,
+        "reliability": 73
+      },
+      "opp2": {
+        "playerId": null,
+        "level": 4.89,
+        "reliability": 96
+      },
+      "levelAfter": 5.09,
+      "strengths": [],
+      "toImprove": [],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_102",
+      "date": "2026-10-08",
+      "savedAt": "2026-10-08T19:30:00.000Z",
+      "clubId": "c_1",
+      "side": "left",
+      "sets": [
+        [
+          6,
+          1
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.07,
+        "reliability": 93
+      },
+      "partner": {
+        "playerId": "p_5",
+        "level": 4.56,
+        "reliability": 78
+      },
+      "opp1": {
+        "playerId": null,
+        "level": 4.43,
+        "reliability": 72
+      },
+      "opp2": {
+        "playerId": "p_6",
+        "level": 4.31,
+        "reliability": 90
+      },
+      "levelAfter": null,
+      "strengths": [
+        "forehand groundstroke"
+      ],
+      "toImprove": [
+        "bajada",
+        "choosing the right shot"
+      ],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_103",
+      "date": "2026-10-15",
+      "savedAt": "2026-10-15T19:30:00.000Z",
+      "clubId": "c_4",
+      "side": "left",
+      "sets": [
+        [
+          7,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "me": {
+        "level": 5.1,
+        "reliability": 93
+      },
+      "partner": {
+        "playerId": "p_4",
+        "level": 5.04,
+        "reliability": 83
+      },
+      "opp1": {
+        "playerId": "p_3",
+        "level": 5.35,
+        "reliability": 93
+      },
+      "opp2": {
+        "playerId": "p_7",
+        "level": 4.9,
+        "reliability": 90
+      },
+      "levelAfter": null,
+      "strengths": [
+        "lob",
+        "positioning",
+        "communication with partner"
+      ],
+      "toImprove": [
+        "forehand groundstroke"
+      ],
+      "focus": {
+        "shot": "communication with partner",
+        "rating": 1
+      },
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_104",
+      "date": "2026-10-16",
+      "savedAt": "2026-10-16T19:30:00.000Z",
+      "clubId": "c_4",
+      "side": "right",
+      "sets": [
+        [
+          5,
+          7
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.08,
+        "reliability": 93
+      },
+      "partner": {
+        "playerId": "p_4",
+        "level": 5.72,
+        "reliability": 91
+      },
+      "opp1": {
+        "playerId": "p_3",
+        "level": 5.54,
+        "reliability": 91
+      },
+      "opp2": {
+        "playerId": null,
+        "level": 5.44,
+        "reliability": 61
+      },
+      "levelAfter": null,
+      "strengths": [
+        "choosing the right shot",
+        "backhand volley"
+      ],
+      "toImprove": [
+        "forehand groundstroke"
+      ],
+      "focus": {
+        "shot": "vibora",
+        "rating": 5
+      },
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_105",
+      "date": "2026-10-17",
+      "savedAt": "2026-10-17T19:30:00.000Z",
+      "clubId": "c_1",
+      "side": "left",
+      "sets": [
+        [
+          6,
+          3
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "me": {
+        "level": 5.07,
+        "reliability": 94
+      },
+      "partner": {
+        "playerId": "p_15",
+        "level": 4.98,
+        "reliability": 72
+      },
+      "opp1": {
+        "playerId": "p_1",
+        "level": 5.58,
+        "reliability": 77
+      },
+      "opp2": {
+        "playerId": "p_4",
+        "level": 5.34,
+        "reliability": 72
+      },
+      "levelAfter": null,
+      "strengths": [
+        "bandeja"
+      ],
+      "toImprove": [
+        "positioning"
+      ],
+      "focus": {
+        "shot": "bajada",
+        "rating": 2
+      },
+      "notes": "Opponents very strong at the net",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_106",
+      "date": "2026-10-18",
+      "savedAt": "2026-10-18T19:30:00.000Z",
+      "clubId": "c_2",
+      "side": "left",
+      "sets": [
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.12,
+        "reliability": 94
+      },
+      "partner": {
+        "playerId": "p_1",
+        "level": 5.74,
+        "reliability": 45
+      },
+      "opp1": {
+        "playerId": "p_15",
+        "level": 5.93,
+        "reliability": 95
+      },
+      "opp2": {
+        "playerId": null,
+        "level": 5.79,
+        "reliability": 95
+      },
+      "levelAfter": 5.11,
+      "strengths": [
+        "backhand volley"
+      ],
+      "toImprove": [
+        "footwork and movement",
+        "bajada"
+      ],
+      "focus": {
+        "shot": "consistency (fewer unforced errors)",
+        "rating": null
+      },
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_107",
+      "date": "2026-10-25",
+      "savedAt": "2026-10-25T19:30:00.000Z",
+      "clubId": "c_4",
+      "side": "right",
+      "sets": [
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.11,
+        "reliability": 94
+      },
+      "partner": {
+        "playerId": "p_4",
+        "level": 4.91,
+        "reliability": 75
+      },
+      "opp1": {
+        "playerId": "p_7",
+        "level": 5.71,
+        "reliability": 94
+      },
+      "opp2": {
+        "playerId": "p_20",
+        "level": 5.5,
+        "reliability": 95
+      },
+      "levelAfter": 5.09,
+      "strengths": [
+        "bajada",
+        "forehand groundstroke"
+      ],
+      "toImprove": [
+        "bajada",
+        "footwork and movement",
+        "choosing the right shot"
+      ],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_108",
+      "date": "2026-10-26",
+      "savedAt": "2026-10-26T19:30:00.000Z",
+      "clubId": "c_4",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          1
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "me": {
+        "level": 5.09,
+        "reliability": 94
+      },
+      "partner": {
+        "playerId": "p_18",
+        "level": 5.31,
+        "reliability": 94
+      },
+      "opp1": {
+        "playerId": "p_20",
+        "level": 5.39,
+        "reliability": 97
+      },
+      "opp2": {
+        "playerId": "p_2",
+        "level": 4.95,
+        "reliability": 98
+      },
+      "levelAfter": 5.13,
+      "strengths": [
+        "chiquita"
+      ],
+      "toImprove": [
+        "smash (flat)",
+        "forehand groundstroke",
+        "return of serve"
+      ],
+      "focus": {
+        "shot": "vibora",
+        "rating": 3
+      },
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_109",
+      "date": "2026-10-27",
+      "savedAt": "2026-10-27T19:30:00.000Z",
+      "clubId": "c_5",
+      "side": "left",
+      "sets": [
+        [
+          4,
+          6
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.13,
+        "reliability": 94
+      },
+      "partner": {
+        "playerId": null,
+        "level": 5.31,
+        "reliability": 77
+      },
+      "opp1": {
+        "playerId": "p_17",
+        "level": 5.84,
+        "reliability": 72
+      },
+      "opp2": {
+        "playerId": "p_5",
+        "level": 5.72,
+        "reliability": 73
+      },
+      "levelAfter": null,
+      "strengths": [
+        "serve",
+        "backhand volley",
+        "backhand groundstroke"
+      ],
+      "toImprove": [
+        "positioning"
+      ],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_110",
+      "date": "2026-11-01",
+      "savedAt": "2026-11-01T19:30:00.000Z",
+      "clubId": "c_4",
+      "side": "right",
+      "sets": [
+        [
+          4,
+          6
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.11,
+        "reliability": 94
+      },
+      "partner": {
+        "playerId": "p_1",
+        "level": 4.95,
+        "reliability": 97
+      },
+      "opp1": {
+        "playerId": "p_20",
+        "level": 5.12,
+        "reliability": 87
+      },
+      "opp2": {
+        "playerId": "p_2",
+        "level": 4.92,
+        "reliability": 79
+      },
+      "levelAfter": 5.09,
+      "strengths": [
+        "vibora",
+        "choosing the right shot"
+      ],
+      "toImprove": [
+        "communication with partner",
+        "choosing the right shot",
+        "forehand groundstroke"
+      ],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_111",
+      "date": "2026-11-05",
+      "savedAt": "2026-11-05T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          4
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "me": {
+        "level": 5.09,
+        "reliability": 95
+      },
+      "partner": {
+        "playerId": null,
+        "level": 4.78,
+        "reliability": 84
+      },
+      "opp1": {
+        "playerId": "p_15",
+        "level": 5.17,
+        "reliability": 81
+      },
+      "opp2": {
+        "playerId": "p_4",
+        "level": 4.72,
+        "reliability": 79
+      },
+      "levelAfter": null,
+      "strengths": [
+        "bandeja"
+      ],
+      "toImprove": [
+        "forehand volley",
+        "positioning"
+      ],
+      "focus": {
+        "shot": "forehand volley",
+        "rating": 3
+      },
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_112",
+      "date": "2026-11-16",
+      "savedAt": "2026-11-16T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "me": {
+        "level": 5.06,
+        "reliability": 95
+      },
+      "partner": {
+        "playerId": "p_13",
+        "level": 4.75,
+        "reliability": 83
+      },
+      "opp1": {
+        "playerId": null,
+        "level": 4.92,
+        "reliability": 74
+      },
+      "opp2": {
+        "playerId": "p_16",
+        "level": 4.7,
+        "reliability": 73
+      },
+      "levelAfter": 5.09,
+      "strengths": [
+        "consistency (fewer unforced errors)",
+        "backhand groundstroke",
+        "forehand groundstroke"
+      ],
+      "toImprove": [
+        "positioning"
+      ],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_113",
+      "date": "2026-11-17",
+      "savedAt": "2026-11-17T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": "left",
+      "sets": [
+        [
+          6,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "me": {
+        "level": 5.09,
+        "reliability": 95
+      },
+      "partner": {
+        "playerId": "p_1",
+        "level": 5.03,
+        "reliability": 93
+      },
+      "opp1": {
+        "playerId": "p_17",
+        "level": 5.14,
+        "reliability": 91
+      },
+      "opp2": {
+        "playerId": "p_11",
+        "level": 4.93,
+        "reliability": 85
+      },
+      "levelAfter": 5.13,
+      "strengths": [
+        "smash (flat)",
+        "consistency (fewer unforced errors)",
+        "chiquita"
+      ],
+      "toImprove": [
+        "chiquita",
+        "return of serve"
+      ],
+      "focus": {
+        "shot": "lob",
+        "rating": 5
+      },
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_114",
+      "date": "2026-11-19",
+      "savedAt": "2026-11-19T19:30:00.000Z",
+      "clubId": "c_1",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "me": {
+        "level": 5.13,
+        "reliability": 95
+      },
+      "partner": {
+        "playerId": "p_8",
+        "level": 5.06,
+        "reliability": 55
+      },
+      "opp1": {
+        "playerId": "p_7",
+        "level": 5.25,
+        "reliability": 73
+      },
+      "opp2": {
+        "playerId": "p_5",
+        "level": 4.79,
+        "reliability": 92
+      },
+      "levelAfter": null,
+      "strengths": [
+        "forehand groundstroke"
+      ],
+      "toImprove": [
+        "lob",
+        "backhand groundstroke",
+        "mindset"
+      ],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_115",
+      "date": "2026-11-20",
+      "savedAt": "2026-11-20T19:30:00.000Z",
+      "clubId": "c_2",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          7
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.16,
+        "reliability": 95
+      },
+      "partner": {
+        "playerId": "p_4",
+        "level": 5.03,
+        "reliability": 72
+      },
+      "opp1": {
+        "playerId": "p_12",
+        "level": 5.49,
+        "reliability": 97
+      },
+      "opp2": {
+        "playerId": "p_3",
+        "level": 5.47,
+        "reliability": 72
+      },
+      "levelAfter": 5.15,
+      "strengths": [
+        "forehand groundstroke"
+      ],
+      "toImprove": [
+        "consistency (fewer unforced errors)",
+        "forehand groundstroke",
+        "footwork and movement"
+      ],
+      "focus": {
+        "shot": "return of serve",
+        "rating": 1
+      },
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_116",
+      "date": "2026-11-24",
+      "savedAt": "2026-11-24T19:30:00.000Z",
+      "clubId": "c_2",
+      "side": "right",
+      "sets": [
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "me": {
+        "level": 5.15,
+        "reliability": 95
+      },
+      "partner": {
+        "playerId": "p_1",
+        "level": 4.42,
+        "reliability": 89
+      },
+      "opp1": {
+        "playerId": "p_16",
+        "level": 5.11,
+        "reliability": 98
+      },
+      "opp2": {
+        "playerId": "p_20",
+        "level": 4.8,
+        "reliability": 94
+      },
+      "levelAfter": 5.12,
+      "strengths": [
+        "backhand volley"
+      ],
+      "toImprove": [
+        "footwork and movement",
+        "lob"
+      ],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_117",
+      "date": "2026-11-25",
+      "savedAt": "2026-11-25T19:30:00.000Z",
+      "clubId": "c_3",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          1
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "me": {
+        "level": 5.12,
+        "reliability": 95
+      },
+      "partner": {
+        "playerId": "p_15",
+        "level": 4.54,
+        "reliability": 83
+      },
+      "opp1": {
+        "playerId": "p_14",
+        "level": 5.16,
+        "reliability": 81
+      },
+      "opp2": {
+        "playerId": "p_1",
+        "level": 4.82,
+        "reliability": 95
+      },
+      "levelAfter": null,
+      "strengths": [
+        "forehand groundstroke",
+        "positioning",
+        "communication with partner"
+      ],
+      "toImprove": [
+        "backhand groundstroke",
+        "smash (flat)",
+        "forehand groundstroke"
+      ],
+      "focus": null,
+      "notes": "",
+      "source": "practice"
+    },
+    {
+      "id": "m_prac_118",
+      "date": "2026-11-27",
+      "savedAt": "2026-11-27T19:30:00.000Z",
+      "clubId": "c_5",
+      "side": "right",
+      "sets": [
+        [
+          6,
+          7
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "me": {
+        "level": 5.14,
+        "reliability": 96
+      },
+      "partner": {
+        "playerId": "p_3",
+        "level": 5.68,
+        "reliability": 72
+      },
+      "opp1": {
+        "playerId": "p_5",
+        "level": 5.52,
+        "reliability": 73
+      },
+      "opp2": {
+        "playerId": "p_18",
+        "level": 5.43,
+        "reliability": 87
+      },
+      "levelAfter": null,
+      "strengths": [
+        "communication with partner",
+        "chiquita",
+        "backhand volley"
+      ],
+      "toImprove": [
+        "vibora"
+      ],
+      "focus": {
+        "shot": "consistency (fewer unforced errors)",
+        "rating": 3
+      },
+      "notes": "",
+      "source": "practice"
+    }
+  ]
+}

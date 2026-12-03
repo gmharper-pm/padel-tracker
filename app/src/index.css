@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@700&display=swap');
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+/*
+  Design tokens from ../../DESIGN.md ("Floodlight on navy"). Dark only: there's no light version.
+  shadcn's variable names are mapped onto DESIGN.md colours so its components match:
+  background, foreground = text, card = surface, border = line, muted-foreground = muted,
+  primary = lime (good: wins, gains, selected tab), destructive = red (bad: losses, drops).
+*/
+:root {
+  --background: #0b1620;
+  --foreground: #ededed;
+  --card: #16222d;
+  --card-foreground: #ededed;
+  --popover: #16222d;
+  --popover-foreground: #ededed;
+  --primary: #d7ff1e;
+  --primary-foreground: #0b1620;
+  --secondary: #16222d;
+  --secondary-foreground: #ededed;
+  --muted: #16222d;
+  --muted-foreground: #8a8a8a;
+  --accent: #24323e;
+  --accent-foreground: #ededed;
+  --destructive: #ff4d5e;
+  --border: #24323e;
+  --input: #24323e;
+  --ring: #8a8a8a;
+  --radius: 10px;
+  color-scheme: dark;
+}
+
+@theme inline {
+  /* DESIGN.md names */
+  --color-surface: #16222d;
+  --color-line: #24323e;
+  --color-track: #26333f;
+  --color-lime: #d7ff1e;
+  --color-loss: #ff4d5e;
+
+  /* shadcn names, pointing at the variables above */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* Barlow Condensed bold for the app name, headings and every number; Barlow for the rest */
+  --font-heading: "Barlow Condensed", system-ui, sans-serif;
+  --font-sans: "Barlow", system-ui, sans-serif;
+
+  --text-hero: 52px;
+  --text-stat: 26px;
+  --text-appname: 20px;
+  --text-section: 15px;
+  --text-body: 15px;
+  --text-small: 13px;
+  --text-label: 12px;
+
+  --radius-card: 16px;
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+}
+
+@layer base {
+  * { @apply border-border outline-ring/50; }
+  html { @apply font-sans; }
+  body {
+    @apply bg-background text-foreground;
+    font-size: var(--text-body);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer components {
+  /* Small uppercase labels with wide spacing (DESIGN.md "label") */
+  .label { font-size: var(--text-label); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted-foreground); }
+  /* Every number uses the scoreboard font */
+  .num { font-family: var(--font-heading); font-weight: 700; font-variant-numeric: tabular-nums; }
+  /* Groups with too few matches: 40% opacity, not a new colour */
+  .few { opacity: 0.4; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
