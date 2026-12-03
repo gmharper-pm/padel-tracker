@@ -4,7 +4,13 @@
 
 Log your competitive padel matches in a few taps. See on one page where you win and lose: by court side, by partner strength and by opponent strength. Then decide what to work on next.
 
-<!-- TODO: screenshots (Dashboard, Log match) in docs/screenshots/, using practice data -->
+![Dashboard: current level, win rate, game share and level over time](docs/screenshots/dashboard.png)
+
+![Lenses: results by side, partner strength and opponent strength](docs/screenshots/lenses.png)
+
+![Log match: set scores and players by tap](docs/screenshots/log-match.png)
+
+*Screenshots use generated practice data, not real matches.*
 
 ## The problem
 
